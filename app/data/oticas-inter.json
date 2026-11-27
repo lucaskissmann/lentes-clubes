@@ -1599,7 +1599,7 @@
     "cidade": "São Paulo",
     "uf": "SP"
   },
-    {
+  {
     "id": 161,
     "nome": "Ótica Visual",
     "endereco": "Rua Gal Neto, 130, Centro - Rio Grande - RS",
@@ -1607,6 +1607,196 @@
     "image": "/oticas/visual-rg.jpeg",
     "possuiWhatsapp": false,
     "cidade": "Rio Grande",
+    "uf": "RS"
+  },
+  {
+    "id": 162,
+    "nome": "Argus",
+    "endereco": "Rua Luiz da Cunha, 47, Vista Alegre, Vacaria - RS",
+    "whatsapp": "5554999553565",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Vacaria",
+    "uf": "RS"
+  },
+  {
+    "id": 163,
+    "nome": "Ótica Veroni",
+    "endereco": "Avenida Aniceto Zacchi, 625, Ponte do Imaruim, Palhoça - SC",
+    "whatsapp": "554832422646",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": false,
+    "cidade": "Palhoça",
+    "uf": "SC"
+  },
+  {
+    "id": 164,
+    "nome": "Mercadão dos Óculos Gramado",
+    "endereco": "Rua São Pedro, 284, Centro, Gramado - RS",
+    "whatsapp": "5554991580440",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Gramado",
+    "uf": "RS"
+  },
+  {
+    "id": 165,
+    "nome": "Mercadão dos Óculos Rolante",
+    "endereco": "Avenida Borges de Medeiros, 1790, Centro, Rolante - RS",
+    "whatsapp": "5554991580440",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Rolante",
+    "uf": "RS"
+  },
+  {
+    "id": 166,
+    "nome": "Orasis Palhoça",
+    "endereco": "Avenida Barão do Rio Branco, 390, Centro, Palhoça - SC",
+    "whatsapp": "554832427450",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": false,
+    "cidade": "Palhoça",
+    "uf": "SC"
+  },
+  {
+    "id": 167,
+    "nome": "Orasis Praia",
+    "endereco": "Rua Major Joaquim Alexandre de Campos, 5900, Centro, Santo Amaro da Imperatriz - SC",
+    "whatsapp": "554832450972",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": false,
+    "cidade": "Santo Amaro da Imperatriz",
+    "uf": "SC"
+  },
+  {
+    "id": 168,
+    "nome": "Óticas Exata Araranguá",
+    "endereco": "Praça Hercílio Luz, 74, Centro, Araranguá - SC",
+    "whatsapp": "5548999047149",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Araranguá",
+    "uf": "SC"
+  },
+  {
+    "id": 169,
+    "nome": "Óticas Exata Torres",
+    "endereco": "Avenida José Bonifácio, 351, Centro, Torres - RS",
+    "whatsapp": "5551996667719",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Torres",
+    "uf": "RS"
+  },
+  {
+    "id": 170,
+    "nome": "Mercadão dos Óculos Primeira Vista",
+    "endereco": "Avenida Otto Niemeyer, 2690, Cavalhada, Porto Alegre - RS",
+    "whatsapp": "5551997981521",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Porto Alegre",
+    "uf": "RS"
+  },
+  {
+    "id": 171,
+    "nome": "Deluxe Roberto",
+    "endereco": "Rua Pero Vaz de Caminha, 60, Vila Ipiranga, Porto Alegre - RS",
+    "whatsapp": "5551997438523",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Porto Alegre",
+    "uf": "RS"
+  },
+  {
+    "id": 172,
+    "nome": "Óptica Sarandi",
+    "endereco": "Avenida Assis Brasil, 6410, Sarandi, Porto Alegre - RS",
+    "whatsapp": "5551991364280",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Porto Alegre",
+    "uf": "RS"
+  },
+  {
+    "id": 173,
+    "nome": "Ótica Mello",
+    "endereco": "Rua Pinheiro Machado, 522, Centro, Cruz Alta - RS",
+    "whatsapp": "5555991298212",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Cruz Alta",
+    "uf": "RS"
+  },
+  {
+    "id": 174,
+    "nome": "Ótica Iris",
+    "endereco": "Avenida Visconde de Mauá, 260, Centro, Arroio Grande - RS",
+    "whatsapp": "5553984234794",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Arroio Grande",
+    "uf": "RS"
+  },
+  {
+    "id": 175,
+    "nome": "Veja Bem",
+    "endereco": "Rua Rui Barbosa, 11F, Centro, Xanxerê - SC",
+    "whatsapp": "554934332956",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": false,
+    "cidade": "Xanxerê",
+    "uf": "SC"
+  },
+  {
+    "id": 176,
+    "nome": "Escobar e Pescador",
+    "endereco": "Avenida Liberdade, 1396, Santa Isabel, Viamão - RS",
+    "whatsapp": "5551995754567",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Viamão",
+    "uf": "RS"
+  },
+  {
+    "id": 177,
+    "nome": "Óticas Diniz Lajeado",
+    "endereco": "Rua Júlio de Castilhos, 893, Centro, Lajeado - RS",
+    "whatsapp": "5551993654220",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Lajeado",
+    "uf": "RS"
+  },
+  {
+    "id": 178,
+    "nome": "Óticas Diniz Cachoeira",
+    "endereco": "Rua Sete de Setembro, 1472, Centro, Cachoeira do Sul - RS",
+    "whatsapp": "555137415333",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": false,
+    "cidade": "Cachoeira do Sul",
+    "uf": "RS"
+  },
+  {
+    "id": 179,
+    "nome": "Óptica Brilhante",
+    "endereco": "Rua Marechal Floriano, 1516, Centro, Santo Ângelo - RS",
+    "whatsapp": "555533128408",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": false,
+    "cidade": "Santo Ângelo",
+    "uf": "RS"
+  },
+  {
+    "id": 180,
+    "nome": "Usina dos Óculos",
+    "endereco": "Avenida Edgar Pires de Castro, 1670, Aberta dos Morros, Porto Alegre - RS",
+    "whatsapp": "555130621675",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": false,
+    "cidade": "Porto Alegre",
     "uf": "RS"
   }
 ]

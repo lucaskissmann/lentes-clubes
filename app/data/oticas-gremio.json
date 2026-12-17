@@ -1798,5 +1798,175 @@
     "possuiWhatsapp": false,
     "cidade": "Porto Alegre",
     "uf": "RS"
+  },
+  {
+    "id": 181,
+    "nome": "Óticas Diniz Camaragibe",
+    "endereco": "Rua Manoel Honorato da Costa, 555, Vila da Fábrica, Camaragibe - PE",
+    "whatsapp": "5581987593237",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Camaragibe",
+    "uf": "PE"
+  },
+  {
+    "id": 182,
+    "nome": "Óticas Diniz Balneário Camboriú",
+    "endereco": "Rua 1500, 261, Sala 04, Centro, Balneário Camboriú - SC",
+    "whatsapp": "5542999542454",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Balneário Camboriú",
+    "uf": "SC"
+  },
+  {
+    "id": 183,
+    "nome": "Óticas Diniz Boa Viagem",
+    "endereco": "Rua Padre Carapuceiro, 800, Boa Viagem, Recife - PE",
+    "whatsapp": "5581987572704",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Recife",
+    "uf": "PE"
+  },
+  {
+    "id": 184,
+    "nome": "Óticas Diniz Boa Vista",
+    "endereco": "Rua José de Alencar, 105, Boa Vista, Recife - PE",
+    "whatsapp": "5581979040798",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Recife",
+    "uf": "PE"
+  },
+  {
+    "id": 185,
+    "nome": "Ótica Urbana",
+    "endereco": "Rua Pinto Bandeira, 379, Centro Histórico, Porto Alegre - RS",
+    "whatsapp": "5551999449500",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Porto Alegre",
+    "uf": "RS"
+  },
+  {
+    "id": 186,
+    "nome": "Ótica Brígido",
+    "endereco": "Avenida Liberdade, 1518, Santa Isabel, Viamão - RS",
+    "whatsapp": "5551993945889",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Viamão",
+    "uf": "RS"
+  },
+  {
+    "id": 187,
+    "nome": "Óticas Diniz Franca",
+    "endereco": "Rua General Telles, 1495, Centro, Franca - SP",
+    "whatsapp": "551637218283",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": false,
+    "cidade": "Franca",
+    "uf": "SP"
+  },
+  {
+    "id": 188,
+    "nome": "Óticas Diniz Marília",
+    "endereco": "Avenida Sampaio Vidal, 714, Centro, Marília - SP",
+    "whatsapp": "551434135510",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": false,
+    "cidade": "Marília",
+    "uf": "SP"
+  },
+  {
+    "id": 189,
+    "nome": "Óticas Diniz Marília Nove de Julho",
+    "endereco": "Rua Nove de Julho, 1100, Centro, Marília - SP",
+    "whatsapp": "551434223122",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": false,
+    "cidade": "Marília",
+    "uf": "SP"
+  },
+  {
+    "id": 190,
+    "nome": "Óticas Diniz Pina",
+    "endereco": "Rua República do Líbano, 251, Pina, Recife - PE",
+    "whatsapp": "5581987532335",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Recife",
+    "uf": "PE"
+  },
+  {
+    "id": 191,
+    "nome": "Óticas Diniz Shopping Aricanduva",
+    "endereco": "Avenida Aricanduva, 5555, Vila Aricanduva, São Paulo - SP",
+    "whatsapp": "5511947477923",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "São Paulo",
+    "uf": "SP"
+  },
+  {
+    "id": 192,
+    "nome": "Óticas Diniz Igarassu",
+    "endereco": "Rua Mário Mello, 35, Centro, Igarassu - PE",
+    "whatsapp": "5581999048679",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Igarassu",
+    "uf": "PE"
+  },
+  {
+    "id": 193,
+    "nome": "Óticas Diniz Barão Campinas",
+    "endereco": "Rua Barão de Jaguara, 1405, Centro, Campinas - SP",
+    "whatsapp": "5519992535959",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Campinas",
+    "uf": "SP"
+  },
+  {
+    "id": 194,
+    "nome": "Óticas Diniz Ourinhos",
+    "endereco": "Rua Antônio Carlos Mori, 287, Centro, Ourinhos - SP",
+    "whatsapp": "5514999044379",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Ourinhos",
+    "uf": "SP"
+  },
+  {
+    "id": 195,
+    "nome": "Realce Vision",
+    "endereco": "Rua Doutor Gastão Vidigal, 1132, Vila Leopoldina, São Paulo - SP",
+    "whatsapp": "5511934573201",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "São Paulo",
+    "uf": "SP"
+  },
+  {
+    "id": 196,
+    "nome": "Casa dos Óculos",
+    "endereco": "Avenida 8, 72, Zona Central, Rio Claro - SP",
+    "whatsapp": "5519997143400",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Rio Claro",
+    "uf": "SP"
+  },
+  {
+    "id": 197,
+    "nome": "AVS Comércio",
+    "endereco": "Rua Mapixi, 70, Vila Verde, São Paulo - SP",
+    "whatsapp": "551120533829",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": false,
+    "cidade": "São Paulo",
+    "uf": "SP"
   }
 ]

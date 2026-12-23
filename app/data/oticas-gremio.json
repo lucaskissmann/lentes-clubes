@@ -1968,5 +1968,15 @@
     "possuiWhatsapp": false,
     "cidade": "São Paulo",
     "uf": "SP"
+  },
+  {
+    "id": 198,
+    "nome": "Óticas Diniz",
+    "endereco": "Av. Deputado Luis Eduardo Magalha, 380, Centro, Camaçari - BA",
+    "whatsapp": "5573988335690",
+    "image": "/oticas/default.png",
+    "possuiWhatsapp": true,
+    "cidade": "Camaçari",
+    "uf": "BA"
   }
 ]
